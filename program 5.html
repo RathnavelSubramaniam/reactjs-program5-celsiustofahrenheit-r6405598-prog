@@ -20,10 +20,12 @@
             const celsius = [0, 10, 20, 30, 40, 100];
 
             // Convert to Fahrenheit using map()
-           
-            
+            const fahrenheit = celsius.map(c => (c * 9/5) + 32);
 
             // Display the results
+            const result = celsius.map((c, index) => 
+                `${c}°C = ${fahrenheit[index]}°F`
+            ).join("<br>");
 
             document.getElementById("output").innerHTML = result;
         }
